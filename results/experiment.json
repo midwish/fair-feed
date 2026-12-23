@@ -1,0 +1,29 @@
+{
+  "people": 24459,
+  "rate": 0.35540484619982526,
+  "false_alarms": {
+    "by view": 0.262,
+    "by person": 0.05,
+    "by person with CUPED": 0.0495
+  },
+  "noise_removed_by_cuped": 0.2541742020402691,
+  "sample_sizes": [
+    {
+      "relative_change": 0.01,
+      "people_per_group": 98247,
+      "people_per_group_cuped": 73276
+    },
+    {
+      "relative_change": 0.02,
+      "people_per_group": 24562,
+      "people_per_group_cuped": 18319
+    },
+    {
+      "relative_change": 0.05,
+      "people_per_group": 3930,
+      "people_per_group_cuped": 2932
+    }
+  ],
+  "planted_change": 0.02447787759348538,
+  "planted_change_found": 0.808
+}

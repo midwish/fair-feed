@@ -1,0 +1,38 @@
+[
+  {
+    "tested_on": "random views",
+    "trained_on": "algorithm log",
+    "views": 504055,
+    "actual_rate": 0.09033339615716539,
+    "auc": 0.6643451690338125,
+    "log_loss": 0.4728820467298446,
+    "predicted_rate": 0.33803247177723833
+  },
+  {
+    "tested_on": "random views",
+    "trained_on": "random views",
+    "views": 504055,
+    "actual_rate": 0.09033339615716539,
+    "auc": 0.7038738490295381,
+    "log_loss": 0.28070686541239687,
+    "predicted_rate": 0.08978102766646821
+  },
+  {
+    "tested_on": "algorithm feed",
+    "trained_on": "algorithm log",
+    "views": 55484,
+    "actual_rate": 0.3422067623098551,
+    "auc": 0.7050938383221463,
+    "log_loss": 0.58262988508283,
+    "predicted_rate": 0.35251970065349086
+  },
+  {
+    "tested_on": "algorithm feed",
+    "trained_on": "random views",
+    "views": 55484,
+    "actual_rate": 0.3422067623098551,
+    "auc": 0.6732792020735591,
+    "log_loss": 0.7679319534061699,
+    "predicted_rate": 0.13228388014847284
+  }
+]

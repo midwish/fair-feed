@@ -1,0 +1,101 @@
+{
+  "feeds": {
+    "people": 24435,
+    "algorithm": 0.35535110518205026,
+    "random": 0.08565711164682839,
+    "difference": 0.2696939935352219,
+    "low": 0.26631722509392347,
+    "high": 0.27321360701306735
+  },
+  "advantage": {
+    "random_feed": 0.08745444389461877,
+    "better_videos_only": 0.1476079536597089,
+    "algorithm_feed": 0.35540811447068343,
+    "share_from_videos": 0.22449220283405005
+  },
+  "rankings": [
+    {
+      "min_views": 30,
+      "videos": 1529,
+      "top_videos": 152,
+      "rank_agreement": 0.3325968286870586,
+      "rank_agreement_best_possible": 0.7128182442079325,
+      "shared_top_videos": 0.16447368421052633,
+      "judged_all_videos": 0.1321264948146934,
+      "judged_chosen_by_algorithm_log": 0.14723952089844078,
+      "judged_chosen_by_random_log": 0.24382983515127113
+    },
+    {
+      "min_views": 50,
+      "videos": 1071,
+      "top_videos": 107,
+      "rank_agreement": 0.351067975897024,
+      "rank_agreement_best_possible": 0.6984194375321523,
+      "shared_top_videos": 0.1308411214953271,
+      "judged_all_videos": 0.14140875086405313,
+      "judged_chosen_by_algorithm_log": 0.15811095881069817,
+      "judged_chosen_by_random_log": 0.25276645890971394
+    },
+    {
+      "min_views": 100,
+      "videos": 540,
+      "top_videos": 54,
+      "rank_agreement": 0.36355960960825817,
+      "rank_agreement_best_possible": 0.7093155633035392,
+      "shared_top_videos": 0.1111111111111111,
+      "judged_all_videos": 0.1556416631237786,
+      "judged_chosen_by_algorithm_log": 0.17416663047906578,
+      "judged_chosen_by_random_log": 0.27185947384482984
+    }
+  ],
+  "lengths": [
+    {
+      "length": "18-30 s",
+      "algorithm": 0.33728813559322035,
+      "algorithm_vs_shortest": 1.0,
+      "algorithm_low": 1.0,
+      "algorithm_high": 1.0,
+      "random": 0.08235845071715854,
+      "random_vs_shortest": 1.0,
+      "random_low": 1.0,
+      "random_high": 1.0
+    },
+    {
+      "length": "30-60 s",
+      "algorithm": 0.3791022034692921,
+      "algorithm_vs_shortest": 1.1239713570195091,
+      "algorithm_low": 1.101108978467895,
+      "algorithm_high": 1.1465617158022638,
+      "random": 0.09230925179478618,
+      "random_vs_shortest": 1.1208230726899102,
+      "random_low": 1.091035281467623,
+      "random_high": 1.1483534875166364
+    },
+    {
+      "length": "1-2 min",
+      "algorithm": 0.4125773977507266,
+      "algorithm_vs_shortest": 1.2232194204669784,
+      "algorithm_low": 1.1970817651916763,
+      "algorithm_high": 1.247150627972009,
+      "random": 0.09210853565298559,
+      "random_vs_shortest": 1.1183859682998591,
+      "random_low": 1.0936786113021812,
+      "random_high": 1.1441466144415902
+    },
+    {
+      "length": "over 2 min",
+      "algorithm": 0.33512181768409527,
+      "algorithm_vs_shortest": 0.9935772484101316,
+      "algorithm_low": 0.9719909576026012,
+      "algorithm_high": 1.0150033236357048,
+      "random": 0.07560932267104094,
+      "random_vs_shortest": 0.9180517847610326,
+      "random_low": 0.895283163351566,
+      "random_high": 0.9407402612617034
+    }
+  ],
+  "cost": {
+    "share_random": 0.01,
+    "long_views_lost": 0.007589507661642271
+  }
+}
